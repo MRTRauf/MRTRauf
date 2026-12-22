@@ -20,18 +20,20 @@ My work spans **telecommunications**, **football analytics**, and **applied mach
 
 | Telecommunications | Football analytics | Applied machine learning |
 | :--- | :--- | :--- |
-| [![Network KPI anomaly detector dashboard](https://raw.githubusercontent.com/MRTRauf/network-kpi-anomaly-detector/main/assets/dashboard_overview.png)](https://github.com/MRTRauf/network-kpi-anomaly-detector) | [![Touchline AI player scouting dashboard](https://raw.githubusercontent.com/MRTRauf/touchline-ai/main/assets/dashboard.png)](https://github.com/MRTRauf/touchline-ai) | [![Predictive maintenance fleet chart](https://raw.githubusercontent.com/MRTRauf/predictive-maintenance-rul/main/docs/dashboard_fleet_chart.png)](https://github.com/MRTRauf/predictive-maintenance-rul) |
-| **[Network KPI Anomaly Detector](https://github.com/MRTRauf/network-kpi-anomaly-detector)** | **[Touchline AI](https://github.com/MRTRauf/touchline-ai)** | **[Predictive Maintenance RUL](https://github.com/MRTRauf/predictive-maintenance-rul)** |
-| Investigate unusual network behaviour using past-only features and chronological validation. | Explore player profiles, compare statistical similarities, and build a session shortlist. | Estimate remaining engine life on NASA CMAPSS and review units through a triage dashboard. |
-| Python · Time series · Streamlit | Python · scikit-learn · Streamlit | Python · Regression · Streamlit |
+| [![Network KPI anomaly detector dashboard](https://raw.githubusercontent.com/MRTRauf/network-kpi-anomaly-detector/main/assets/dashboard_overview.png)](https://github.com/MRTRauf/network-kpi-anomaly-detector) | [![ContextScout v3 demo showing a historical player’s passing map](https://raw.githubusercontent.com/MRTRauf/ContextScout-v3/main/assets/demo/03_player_profile.gif)](https://github.com/MRTRauf/ContextScout-v3) | [![Predictive maintenance fleet chart](https://raw.githubusercontent.com/MRTRauf/predictive-maintenance-rul/main/docs/dashboard_fleet_chart.png)](https://github.com/MRTRauf/predictive-maintenance-rul) |
+| **[Network KPI Anomaly Detector](https://github.com/MRTRauf/network-kpi-anomaly-detector)** | **[ContextScout v3](https://github.com/MRTRauf/ContextScout-v3)** | **[Predictive Maintenance RUL](https://github.com/MRTRauf/predictive-maintenance-rul)** |
+| Investigate unusual network behaviour using past-only features and chronological validation. | Explore historical player profiles, compare passing maps, and manage a manual recruitment shortlist. | Estimate remaining engine life on NASA CMAPSS and review units through a triage dashboard. |
+| Python · Time series · Streamlit | React · TypeScript · Vite | Python · Regression · Streamlit |
 
-**Also explore** · [5G slice selection](https://github.com/MRTRauf/network-slicing-decision-support-tool) · [Layer-1 signal diagnostics](https://github.com/MRTRauf/l1-ml-signal-analytics) · [PathwayLab](https://github.com/MRTRauf/pathwaylab) · [ClubOps reporting](https://github.com/MRTRauf/clubops-intelligence-public)
+**Also explore** · [5G slice selection](https://github.com/MRTRauf/network-slicing-decision-support-tool) · [Layer-1 signal diagnostics](https://github.com/MRTRauf/l1-ml-signal-analytics) · [Touchline AI](https://github.com/MRTRauf/touchline-ai) · [PathwayLab](https://github.com/MRTRauf/pathwaylab) · [ClubOps reporting](https://github.com/MRTRauf/clubops-intelligence-public)
+
+ContextScout v3 uses historical StatsBomb and American Soccer Analysis data. Its contextual benchmarks describe historical model performance. Recruitment predictions and tactical fit remain unvalidated.
 
 Touchline AI includes documented retrospective forecasting and data-quality limitations. PathwayLab’s public application uses synthetic demonstration data. Predictive maintenance results use a benchmark dataset.
 
 ## Project directory
 
-**20 public repositories across seven categories.** Start with telecommunications, or jump to another field.
+**22 public repositories across seven categories.** Start with telecommunications, or jump to another field.
 
 [Telco](#telco--communications-engineering) · [Football](#football-analytics) · [Machine learning](#applied-machine-learning) · [NLP & research](#nlp-research--social-network-analysis) · [IP tools](#intellectual-property--workflow-tools) · [Learning](#learning--software-engineering-exercises) · [Website](#portfolio-website)
 
@@ -47,6 +49,7 @@ Touchline AI includes documented retrospective forecasting and data-quality limi
 
 | Project | Focus |
 | --- | --- |
+| [ContextScout v3](https://github.com/MRTRauf/ContextScout-v3) | Historical player exploration, pass-origin maps, comparisons within the same data source and observation window, and a manual shortlist for video review. |
 | [Touchline AI](https://github.com/MRTRauf/touchline-ai) | Player scouting, statistical profile comparison, session shortlists, and retrospective forecasting evidence with documented data-quality limits. |
 | [PathwayLab](https://github.com/MRTRauf/pathwaylab) | Longitudinal training-load analysis, temporal forecasting, and exposure-aware match-involvement research; the public demo uses synthetic data. |
 | [ClubOps Intelligence](https://github.com/MRTRauf/clubops-intelligence-public) | Historical Spanish league fixture analysis with data validation, Excel reporting, an interactive dashboard, and traceable matchday briefings. |
@@ -77,6 +80,7 @@ Touchline AI includes documented retrospective forecasting and data-quality limi
 
 | Project | Focus |
 | --- | --- |
+| [Java Spreadsheet](https://github.com/MRTRauf/Proj_SE_Rauf_Muhammad_UPC) | UPC software engineering coursework with a Java 17 command-line spreadsheet, S2V file storage, and JUnit tests. |
 | [BelajarDS](https://github.com/MRTRauf/BelajarDS) | Data science learning repository. |
 | [PenugasanDSOTI2020](https://github.com/MRTRauf/PenugasanDSOTI2020) | DSOTI 2020 assignment repository. |
 | [Java OOP: Worker Exercise](https://github.com/MRTRauf/Exercise1-SoftEng-WorkerOOPJava) | Software engineering exercise focused on a worker model and object-oriented Java. |
